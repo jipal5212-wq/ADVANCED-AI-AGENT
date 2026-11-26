@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local conversations and generated vector indexes
+chats/
+chromadbStorage/
+vector_store.json
+
+# Contains personal email addresses
+Emails.txt
+
+*.tmp
